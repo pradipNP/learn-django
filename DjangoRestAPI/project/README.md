@@ -41,7 +41,7 @@ DELETE /api/users/<id>/
 ## Sample JSON
 
 {
-"name": "Pradeep",
-"email": "[pradeep@gmail.com](mailto:pradeep@gmail.com)",
-"city": "Chennai"
+"name": "Your_name",
+"email": "[Your_gmail@gmail.com](mailto:Your_gmail@gmail.com)",
+"city": "Your_city"
 }
